@@ -1,0 +1,16 @@
+F:\proiecte visual studio\Curs3AI\Curs3AI\bin\Debug\net8.0-windows\Curs3AI.exe
+F:\proiecte visual studio\Curs3AI\Curs3AI\bin\Debug\net8.0-windows\Curs3AI.deps.json
+F:\proiecte visual studio\Curs3AI\Curs3AI\bin\Debug\net8.0-windows\Curs3AI.runtimeconfig.json
+F:\proiecte visual studio\Curs3AI\Curs3AI\bin\Debug\net8.0-windows\Curs3AI.dll
+F:\proiecte visual studio\Curs3AI\Curs3AI\bin\Debug\net8.0-windows\Curs3AI.pdb
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.Form1.resources
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.csproj.GenerateResource.cache
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.GeneratedMSBuildEditorConfig.editorconfig
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.AssemblyInfoInputs.cache
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.AssemblyInfo.cs
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.csproj.CoreCompileInputs.cache
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.dll
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\refint\Curs3AI.dll
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.pdb
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\Curs3AI.genruntimeconfig.cache
+F:\proiecte visual studio\Curs3AI\Curs3AI\obj\Debug\net8.0-windows\ref\Curs3AI.dll
